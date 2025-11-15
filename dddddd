@@ -1,7 +1,7 @@
 import random
 import telebot
 from logic import  gen_pass 
-bot = telebot.TeleBot("8336841253:AAH59IIqofHz0FzOgwgo6sZueljhdWADHO0")
+bot = telebot.TeleBot("")
 
 oR = ["орел", "решка"]
 Ro = random.choice(oR)
